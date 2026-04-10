@@ -56,7 +56,7 @@ It auto-installs a static FFmpeg build if one is not available.
 ## 🛠️ How to Set Up
 
 ### 1. Import Workflow
-- Load the provided workflow JSON into your n8n instance.  
+- Load the provided workflow JSON into your [n8n account](https://n8n.partnerlinks.io/om1efg2qgvwi).  
 
 ### 2. Google Drive Setup
 - Create or choose a target folder in Drive.  
@@ -80,7 +80,7 @@ It auto-installs a static FFmpeg build if one is not available.
 
 
 ## ✅ Requirements
-- n8n instance with **Execute Command** node enabled (self-hosted/container/VM).  
+- [n8n account](https://n8n.partnerlinks.io/om1efg2qgvwi) with **Execute Command** node enabled (self-hosted/container/VM).  
 - Outbound network access (to fetch static FFmpeg if not installed).  
 - Google Drive OAuth2 credential with permission to the destination folder.  
 - Adequate temporary space in `/tmp` for the uploaded video and generated thumbnail.  
