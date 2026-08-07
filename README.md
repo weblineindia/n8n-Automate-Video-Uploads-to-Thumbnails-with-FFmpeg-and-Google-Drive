@@ -136,11 +136,12 @@ It auto-installs a static FFmpeg build if one is not available.
 
 # 🤝 Need Help?
 
-Looking to extend this workflow? We can help you:  
-- Wire the output to **S3** or **Zoho WorkDrive** instead of Google Drive.  
-- Generate **multiple thumbnails** at custom timestamps.  
-- Enable **public sharing links** automatically.  
-- Add **logging, retry strategies, and monitoring** for production.  
+Looking to extend this workflow? We can help you:
 
-👉 Contact **WeblineIndia Automation Experts** to turn this into a **robust video asset pipeline**.
+* Wire the output to **S3** or **Zoho WorkDrive** instead of Google Drive.
+* Generate **multiple thumbnails** at custom timestamps.
+* Enable **public sharing links** automatically.
+* Add **logging, retry strategies, and monitoring** for production.
+
+👉 Contact **[WeblineIndia Automation Experts](https://www.weblineindia.com/hire-n8n-developers/)** to turn this into a **robust video asset pipeline**.
 
